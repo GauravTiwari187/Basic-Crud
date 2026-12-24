@@ -1,0 +1,11 @@
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\bin\Debug\net8.0\Form.Domain.deps.json
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\bin\Debug\net8.0\Form.Domain.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\bin\Debug\net8.0\Form.Domain.pdb
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\Form.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\Form.Domain.AssemblyInfoInputs.cache
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\Form.Domain.AssemblyInfo.cs
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\Form.Domain.csproj.CoreCompileInputs.cache
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\Form.Domain.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\refint\Form.Domain.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\Form.Domain.pdb
+D:\Interview\Asp.net Crud\Form.Crud\Form.Domain\obj\Debug\net8.0\ref\Form.Domain.dll

@@ -1,0 +1,17 @@
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\bin\Debug\net8.0\Form.Application.deps.json
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\bin\Debug\net8.0\Form.Application.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\bin\Debug\net8.0\Form.Application.pdb
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\bin\Debug\net8.0\Form.Domain.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\bin\Debug\net8.0\Form.Infrastructure.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\bin\Debug\net8.0\Form.Domain.pdb
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\bin\Debug\net8.0\Form.Infrastructure.pdb
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.Application.csproj.AssemblyReference.cache
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.Application.AssemblyInfoInputs.cache
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.Application.AssemblyInfo.cs
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.Application.csproj.CoreCompileInputs.cache
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.App.428DBFCF.Up2Date
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.Application.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\refint\Form.Application.dll
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\Form.Application.pdb
+D:\Interview\Asp.net Crud\Form.Crud\Form.Application\obj\Debug\net8.0\ref\Form.Application.dll
