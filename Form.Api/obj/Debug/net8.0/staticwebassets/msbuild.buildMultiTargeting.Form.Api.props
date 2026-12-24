@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Form.Api.props" />
-</Project>
