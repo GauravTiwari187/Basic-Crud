@@ -9,7 +9,7 @@ namespace Form.Application.Dto
 {
     public class FormDto
     {
-        public Guid Id { get; set; }
+        public Guid? Id { get; set; }
         public string Name { get; set; }
         public string Description { get; set; }
         public int RollNumber { get; set; }
@@ -19,7 +19,7 @@ namespace Form.Application.Dto
         {
             return new FormEntity
             {
-                Id = this.Id,
+                Id = (this.Id == null || this.Id == Guid.Empty) ? Guid.NewGuid() : this.Id.Value,
                 Name = this.Name,
                 Description = this.Description,
                 RollNumber = this.RollNumber
